@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @spazztula and I'm graphic desgnier, part-time dev on my passion projects.
 - Self-hosting maintainning all my projects.
-- 👀 I’m interested in frontend design, HTML5 & CSS3,HUGO framework & coffee
+- 👀 I’m interested in frontend design, HTML5 & CSS3,JS & the HUGO framework. coffee!
   
 
 <!---
