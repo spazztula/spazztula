@@ -7,7 +7,7 @@ Self-taught developer, GNU/Linux user and free software enthusiast. I build and 
 ## What I build
 
 - **[ATHENSNOISE.ROCKS](https://www.athensnoise.rocks/)** — Independent underground music platform, online radio and magazine. Music without the algorithm.
-- **ATHENSNOISE Radio Android** — An independently developed, GPL-licensed radio receiver. Currently preparing its first public release.
+- **ATHENSNOISE Radio Android** — An independently developed, GPL-licensed radio receiver.
 - **[CrustyDev.com](https://www.crustydev.com/)** — Technical writing, self-hosting, free software and the occasional philosophical rambling.
 - **Python development tools** — Purpose-built utilities supporting independent publishing, music curation and infrastructure.
 
