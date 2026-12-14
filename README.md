@@ -28,7 +28,4 @@ I believe time is an engineering resource. Not everything needs to be built toda
 **Time stacks the wins.**
 
 ---
-
-**Ερασιτέχνης** — a lover of the craft.
-
 Powered by Debian, curiosity, underground music and unreasonable quantities of coffee.
